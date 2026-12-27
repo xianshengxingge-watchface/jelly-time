@@ -1,0 +1,84 @@
+{
+  "item": {
+    "id": "979878555810",
+    "restype": "watchface",
+    "name": "果冻时刻",
+    "description": "把两层撞色果冻叠在一起，圆鼓鼓的数字旁散落着几颗糖果。",
+    "preview": [
+      "media/1-O66.png",
+      "media/2-O65.png",
+      "media/3-P62.png",
+      "media/4-P67.png",
+      "media/5-AOD.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.4",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65540
+    },
+    "xmrw5": {
+      "version": "1.0.4",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65540
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65536
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65536
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws3.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb9.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb9p.bin",
+      "versionCode": 65536
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws441.bin",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws541.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
